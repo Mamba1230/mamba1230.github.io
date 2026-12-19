@@ -1,0 +1,58 @@
+/* Переключатель языка MusicHub (подключается после style.css) */
+.lang { position: relative; }
+.lang > summary {
+    list-style: none;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    height: 36px;
+    padding: 0 10px;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    background: rgba(255, 255, 255, .04);
+    color: #d8d8de;
+    font: 600 12px/1 Inter, system-ui, sans-serif;
+    letter-spacing: .04em;
+    cursor: pointer;
+    user-select: none;
+    transition: background .2s, border-color .2s, color .2s;
+}
+.lang > summary::-webkit-details-marker { display: none; }
+.lang > summary:hover,
+.lang[open] > summary {
+    background: rgba(255, 255, 255, .09);
+    border-color: rgba(230, 191, 163, .45);
+    color: #fff;
+}
+.lang-menu {
+    position: absolute;
+    right: 0;
+    top: calc(100% + 8px);
+    min-width: 168px;
+    padding: 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    border-radius: 14px;
+    border: 1px solid rgba(255, 255, 255, .1);
+    background: rgba(16, 16, 20, .96);
+    backdrop-filter: blur(16px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, .5);
+    z-index: 100;
+}
+.lang-menu a {
+    display: block;
+    padding: 9px 12px;
+    border-radius: 9px;
+    color: #cfcfd6;
+    font: 500 14px/1.2 Inter, system-ui, sans-serif;
+    text-decoration: none;
+    transition: background .15s, color .15s;
+}
+.lang-menu a:hover { background: rgba(255, 255, 255, .08); color: #fff; }
+.lang-menu a[aria-current="true"] { color: #e6bfa3; background: rgba(230, 191, 163, .1); }
+
+@media (max-width: 720px) {
+    .lang > summary span { display: none; }
+    .lang > summary { padding: 0 9px; }
+}

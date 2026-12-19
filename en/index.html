@@ -1,0 +1,539 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <!-- Yandex.Metrika counter -->
+<script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+        m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+        m[i].l=1*new Date();
+        for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+        k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+    })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=113757098', 'ym');
+
+    ym(113757098, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+</script>
+<noscript><div><img src="https://mc.yandex.ru/watch/113757098" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+<!-- /Yandex.Metrika counter -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MusicHub — all your music in one window</title>
+    <meta name="description" content="MusicHub is a free desktop music player for Windows. Yandex Music, YouTube Music, VK and SoundCloud in one window, with live visualizations and AI control.">
+    <meta name="keywords" content="music player for Windows, Yandex Music desktop app, YouTube Music desktop, VK Music player, SoundCloud desktop, all-in-one music player, music visualizer, free music player, AI music player, MusicHub download">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="theme-color" content="#08080a">
+    <link rel="canonical" href="https://mamba1230.github.io/en/">
+    <link rel="alternate" hreflang="ru" href="https://mamba1230.github.io/">
+    <link rel="alternate" hreflang="en" href="https://mamba1230.github.io/en/">
+    <link rel="alternate" hreflang="uk" href="https://mamba1230.github.io/uk/">
+    <link rel="alternate" hreflang="es" href="https://mamba1230.github.io/es/">
+    <link rel="alternate" hreflang="pt" href="https://mamba1230.github.io/pt/">
+    <link rel="alternate" hreflang="de" href="https://mamba1230.github.io/de/">
+    <link rel="alternate" hreflang="fr" href="https://mamba1230.github.io/fr/">
+    <link rel="alternate" hreflang="tr" href="https://mamba1230.github.io/tr/">
+    <link rel="alternate" hreflang="zh-Hans" href="https://mamba1230.github.io/zh/">
+    <link rel="alternate" hreflang="x-default" href="https://mamba1230.github.io/en/">
+
+    <meta property="og:title" content="MusicHub — all your music in one window">
+    <meta property="og:description" content="Yandex Music, YouTube Music, VK and SoundCloud in one app. Free.">
+    <meta property="og:image" content="https://mamba1230.github.io/img/main-screenshot.png">
+    <meta property="og:url" content="https://mamba1230.github.io/en/">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MusicHub">
+    <meta property="og:locale" content="en_US">
+    <meta property="og:locale:alternate" content="ru_RU">
+    <meta property="og:locale:alternate" content="uk_UA">
+    <meta property="og:locale:alternate" content="es_ES">
+    <meta property="og:locale:alternate" content="pt_BR">
+    <meta property="og:locale:alternate" content="de_DE">
+    <meta property="og:locale:alternate" content="fr_FR">
+    <meta property="og:locale:alternate" content="tr_TR">
+    <meta property="og:locale:alternate" content="zh_CN">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MusicHub — all your music in one window">
+    <meta name="twitter:description" content="Yandex Music, YouTube Music, VK and SoundCloud in one app. Free.">
+    <meta name="twitter:image" content="https://mamba1230.github.io/img/main-screenshot.png">
+
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "MusicHub",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Windows 10, Windows 11",
+  "description": "A free desktop music player for Windows: Yandex Music, YouTube Music, VK and SoundCloud in one window.",
+  "inLanguage": "en",
+  "url": "https://mamba1230.github.io/en/",
+  "image": "https://mamba1230.github.io/img/main-screenshot.png",
+  "downloadUrl": "https://download.mawba-1230.workers.dev/",
+  "codeRepository": "https://github.com/Mamba1230/MusicHub",
+  "offers": {
+    "@type": "Offer",
+    "price": "0",
+    "priceCurrency": "USD"
+  },
+  "author": {
+    "@type": "Person",
+    "name": "Mamba1230",
+    "url": "https://github.com/Mamba1230"
+  }
+}
+    </script>
+
+    <link rel="icon" href="../favicon.ico" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../lang.css">
+</head>
+<body>
+
+    <div class="bg-grid" aria-hidden="true"></div>
+    <div class="bg-aurora" aria-hidden="true"></div>
+    <div class="bg-noise" aria-hidden="true"></div>
+
+
+    <header class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#top" class="logo" aria-label="MusicHub — home">
+                <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                <span class="logo-text">MusicHub</span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#features">Features</a>
+                <a href="#screenshots">Interface</a>
+                <a href="#how">Get started</a>
+                <a href="#faq">FAQ</a>
+            </nav>
+
+            <div class="nav-actions">
+                <details class="lang">
+                    <summary aria-label="Choose language">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                        <span>EN</span>
+                    </summary>
+                    <div class="lang-menu">
+                        <a href="../" hreflang="ru" lang="ru">Русский</a>
+                        <a href="../en/" hreflang="en" lang="en" aria-current="true">English</a>
+                        <a href="../uk/" hreflang="uk" lang="uk">Українська</a>
+                        <a href="../es/" hreflang="es" lang="es">Español</a>
+                        <a href="../pt/" hreflang="pt" lang="pt">Português</a>
+                        <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+                        <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+                        <a href="../tr/" hreflang="tr" lang="tr">Türkçe</a>
+                        <a href="../zh/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+                    </div>
+                </details>
+                <a href="https://github.com/Mamba1230/MusicHub" class="nav-icon" aria-label="GitHub" target="_blank" rel="noopener">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.73.5.75 5.48.75 11.75c0 4.97 3.22 9.18 7.69 10.67.56.1.77-.24.77-.54v-1.9c-3.13.68-3.79-1.51-3.79-1.51-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.72 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.57 0-1.23.44-2.24 1.16-3.03-.12-.28-.5-1.43.11-2.98 0 0 .95-.3 3.1 1.16a10.7 10.7 0 0 1 5.64 0c2.15-1.46 3.1-1.16 3.1-1.16.61 1.55.23 2.7.11 2.98.72.79 1.16 1.8 1.16 3.03 0 4.33-2.64 5.28-5.15 5.56.4.35.76 1.03.76 2.08v3.08c0 .3.2.65.78.54 4.46-1.5 7.68-5.7 7.68-10.67C23.25 5.48 18.27.5 12 .5Z"/></svg>
+                </a>
+                <a href="https://download.mawba-1230.workers.dev/" class="btn btn-primary btn-sm">Download</a>
+                <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false">
+                    <span></span><span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main id="top">
+
+        <section class="hero">
+            <div class="container hero-inner">
+                <h1 class="hero-title reveal" data-delay="1">
+                    All your music<br>
+                    <span class="accent-text">in one window</span>
+                </h1>
+
+                <p class="hero-sub reveal" data-delay="2">Yandex Music, YouTube Music, VK and SoundCloud in one fast app. Live visualizations, AI control and full customization.</p>
+
+                <div class="hero-actions reveal" data-delay="3">
+                    <a href="https://download.mawba-1230.workers.dev/" class="btn btn-primary btn-lg">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M3 5.5 10.5 4.4v7.1H3V5.5Zm0 13 7.5 1.1v-7H3v5.9Zm8.4 1.2L21 21v-8.4h-9.6v7.1Zm0-15.4v7.2H21V3l-9.6 1.3Z"/></svg>
+                        Download for Windows
+                    </a>
+                    <a href="https://github.com/Mamba1230/MusicHub" class="btn btn-ghost btn-lg" target="_blank" rel="noopener">
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+                        Source code
+                    </a>
+                </div>
+
+                <ul class="hero-meta reveal" data-delay="4">
+                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Free</li>
+                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Windows 10 / 11</li>
+                    <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>Open source</li>
+                </ul>
+            </div>
+
+            <div class="hero-visual reveal" data-delay="3">
+                <div class="hero-halo" aria-hidden="true"></div>
+                <img src="../img/main-screenshot.png" alt="MusicHub interface on desktop and phone" width="1920" height="1080" fetchpriority="high">
+            </div>
+        </section>
+
+
+        <section class="services">
+            <div class="container">
+                <p class="services-label">Works with your favorite services</p>
+                <ul class="services-list">
+                    <li><span class="svc-dot" style="--c:#ffdb4d"></span>Yandex Music</li>
+                    <li><span class="svc-dot" style="--c:#ff3b3b"></span>YouTube Music</li>
+                    <li><span class="svc-dot" style="--c:#2d81ff"></span>VK Music</li>
+                    <li><span class="svc-dot" style="--c:#ff7a1a"></span>SoundCloud</li>
+                    <li><span class="svc-dot" style="--c:#e6bfa3"></span>Custom sites</li>
+                </ul>
+            </div>
+        </section>
+
+
+        <section id="features" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Features</span>
+                    <h2>Thought through to the last detail</h2>
+                    <p>Not just a wrapper around websites, but a full-fledged player that adapts to you.</p>
+                </div>
+
+                <div class="bento">
+
+                    <article class="card card-span-2 reveal">
+                        <div class="card-text">
+                            <div class="card-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>
+                            </div>
+                            <h3>All services together</h3>
+                            <p>Switch between Yandex Music, YouTube Music, SoundCloud and VK in one click. Keep up to two services open at the same time.</p>
+                        </div>
+
+                        <div class="mock mock-services" aria-hidden="true">
+                            <div class="svc-row is-active">
+                                <span class="svc-ico" style="--c:#ffdb4d">Y</span>
+                                <div class="svc-info"><b>Yandex Music</b><small>My Wave · Toxi$</small></div>
+                                <span class="eq"><i></i><i></i><i></i><i></i></span>
+                            </div>
+                            <div class="svc-row is-active">
+                                <span class="svc-ico" style="--c:#ff3b3b">YT</span>
+                                <div class="svc-info"><b>YouTube Music</b><small>Династия · VILLIAN</small></div>
+                                <span class="svc-status">Paused</span>
+                            </div>
+                            <div class="svc-row">
+                                <span class="svc-ico" style="--c:#2d81ff">VK</span>
+                                <div class="svc-info"><b>VK Music</b><small>Ready to launch</small></div>
+                            </div>
+                            <div class="svc-row">
+                                <span class="svc-ico" style="--c:#ff7a1a">SC</span>
+                                <div class="svc-info"><b>SoundCloud</b><small>Ready to launch</small></div>
+                            </div>
+                            <div class="svc-badge">2 active</div>
+                        </div>
+                    </article>
+
+
+                    <article class="card reveal" data-delay="1">
+                        <div class="mock mock-viz" aria-hidden="true">
+                            <div class="viz-bars">
+                                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                            </div>
+                        </div>
+                        <div class="card-text">
+                            <div class="card-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h-2"/></svg>
+                            </div>
+                            <h3>10+ visualizations</h3>
+                            <p>They react to your music in real time: from classic bars to galaxies.</p>
+                        </div>
+                    </article>
+
+
+                    <article class="card reveal">
+                        <div class="mock mock-chat" aria-hidden="true">
+                            <div class="msg msg-user">find Shape of You</div>
+                            <div class="msg msg-bot">
+                                <span class="bot-ava"></span>
+                                <span>Found and playing: <b>Ed Sheeran — Shape of You</b></span>
+                            </div>
+                            <div class="msg msg-user">turn it up</div>
+                            <div class="msg msg-bot typing"><span class="bot-ava"></span><span class="dots"><i></i><i></i><i></i></span></div>
+                        </div>
+                        <div class="card-text">
+                            <div class="card-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l1.9 4.6L18.5 9.5l-4.6 1.9L12 16l-1.9-4.6L5.5 9.5l4.6-1.9L12 3Z"/><path d="M19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9L19 15Z"/></svg>
+                            </div>
+                            <h3>Smart AI chat</h3>
+                            <p>Write like you would to a person: “play next”, “turn it up”. The AI controls the player for you.</p>
+                        </div>
+                    </article>
+
+
+                    <article class="card card-span-2 reveal" data-delay="1">
+                        <div class="card-text">
+                            <div class="card-icon">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.9 4.9l2.8 2.8M16.3 16.3l2.8 2.8M2 12h4M18 12h4M4.9 19.1l2.8-2.8M16.3 7.7l2.8-2.8"/><circle cx="12" cy="12" r="3"/></svg>
+                            </div>
+                            <h3>Plugins and customization</h3>
+                            <p>Plugin store, custom sites, themes, button effects. Every detail of the interface can be tuned to your taste.</p>
+                        </div>
+
+                        <div class="mock mock-settings" aria-hidden="true">
+                            <div class="set-head">
+                                <span>Appearance</span>
+                                <div class="swatches">
+                                    <i style="--c:#e6bfa3" class="on"></i>
+                                    <i style="--c:#8b7bff"></i>
+                                    <i style="--c:#3ddc97"></i>
+                                    <i style="--c:#ff6b8b"></i>
+                                    <i style="--c:#5ac8fa"></i>
+                                </div>
+                            </div>
+                            <div class="set-row"><span>Button effects</span><span class="toggle on"></span></div>
+                            <div class="set-row"><span>Custom sites</span><span class="toggle on"></span></div>
+                            <div class="set-row"><span>Plugin store</span><span class="set-chip">4 new</span></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+
+        <section class="stats">
+            <div class="container stats-grid">
+                <div class="stat reveal"><b>5+</b><span>music services</span></div>
+                <div class="stat reveal" data-delay="1"><b>10+</b><span>visualizations</span></div>
+                <div class="stat reveal" data-delay="2"><b>2</b><span>services at once</span></div>
+                <div class="stat reveal" data-delay="3"><b>$0</b><span>forever</span></div>
+            </div>
+        </section>
+
+
+        <section id="screenshots" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Interface</span>
+                    <h2>Take a look inside</h2>
+                    <p>An interface you won't want to close.</p>
+                </div>
+
+                <div class="gallery reveal">
+                    <div class="tabs" role="tablist">
+                        <button class="tab is-active" role="tab" data-index="0">Yandex Music<span class="tab-progress"></span></button>
+                        <button class="tab" role="tab" data-index="1">Visualizations<span class="tab-progress"></span></button>
+                        <button class="tab" role="tab" data-index="2">Home page<span class="tab-progress"></span></button>
+                        <button class="tab" role="tab" data-index="3">YouTube Music<span class="tab-progress"></span></button>
+                    </div>
+
+                    <div class="window">
+                        <div class="window-bar">
+                            <span class="wdots"><i></i><i></i><i></i></span>
+                            <span class="window-url" id="windowUrl">music.yandex.ru</span>
+                            <span class="wspacer"></span>
+                        </div>
+                        <div class="window-body">
+                            <img src="../img/screenshot-1.png" alt="Yandex Music — My Wave in MusicHub" class="shot is-active" loading="lazy">
+                            <img src="../img/screenshot-2.png" alt="MusicHub visualizer" class="shot" loading="lazy">
+                            <img src="../img/screenshot-3.png" alt="Home screen and AI control" class="shot" loading="lazy">
+                            <img src="../img/screenshot-4.png" alt="YouTube Music in MusicHub" class="shot" loading="lazy">
+                        </div>
+                    </div>
+                    <div class="window-glow" aria-hidden="true"></div>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="how" class="section">
+            <div class="container">
+                <div class="section-head reveal">
+                    <span class="eyebrow">Get started</span>
+                    <h2>Three steps to music</h2>
+                    <p>No MusicHub sign-up: use your own accounts.</p>
+                </div>
+
+                <ol class="steps">
+                    <li class="step reveal">
+                        <span class="step-num">01</span>
+                        <h3>Download</h3>
+                        <p>Get the installer and run it. Installation takes less than a minute.</p>
+                    </li>
+                    <li class="step reveal" data-delay="1">
+                        <span class="step-num">02</span>
+                        <h3>Sign in to services</h3>
+                        <p>Log in to Yandex Music, YouTube, VK or SoundCloud just like in a regular browser.</p>
+                    </li>
+                    <li class="step reveal" data-delay="2">
+                        <span class="step-num">03</span>
+                        <h3>Listen in a new way</h3>
+                        <p>Turn on visualizations, control playback via AI chat and customize everything.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+
+        <section id="faq" class="section">
+            <div class="container faq-wrap">
+                <div class="section-head section-head-left reveal">
+                    <span class="eyebrow">FAQ</span>
+                    <h2>Frequently asked questions</h2>
+                    <p>Didn't find an answer? Write in <a href="https://github.com/Mamba1230/MusicHub/issues" target="_blank" rel="noopener" class="link">GitHub Issues</a>.</p>
+                </div>
+
+                <div class="faq reveal" data-delay="1">
+                    <details open>
+                        <summary>Is it really free?</summary>
+                        <p>Yes. MusicHub is completely free, with no ads or hidden payments. The source code is open on GitHub.</p>
+                    </details>
+                    <details>
+                        <summary>Do I need a subscription to the music services?</summary>
+                        <p>MusicHub opens the official web versions of the services, so your account's terms apply: whatever is available on the website is available in the app.</p>
+                    </details>
+                    <details>
+                        <summary>Is it safe? Where does my data go?</summary>
+                        <p>You sign in directly on the services' own websites. The app's code is open, so you can verify it yourself.</p>
+                    </details>
+                    <details>
+                        <summary>Is there a macOS or Linux version?</summary>
+                        <p>For now MusicHub is available only for Windows 10 and 11 (64-bit). Follow updates on GitHub.</p>
+                    </details>
+                </div>
+            </div>
+        </section>
+
+
+        <section id="download" class="section">
+            <div class="container">
+                <div class="cta reveal">
+                    <div class="cta-glow" aria-hidden="true"></div>
+                    <div class="cta-grid" aria-hidden="true"></div>
+                    <span class="logo-mark logo-mark-lg" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    <h2>Ready to start?</h2>
+                    <p>Download MusicHub and bring all your music together in one place. It's free.</p>
+                    <div class="cta-actions">
+                        <a href="https://download.mawba-1230.workers.dev/" class="btn btn-primary btn-lg btn-shine">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                            Download MusicHub
+                        </a>
+                    </div>
+                    <span class="sys-req">Windows 10 / 11 · 64-bit</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <a href="#top" class="logo">
+                    <span class="logo-mark" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+                    <span class="logo-text">MusicHub</span>
+                </a>
+                <p>A music hub for Windows. All services in one window.</p>
+            </div>
+            <div class="footer-cols">
+                <div>
+                    <h4>Product</h4>
+                    <a href="#features">Features</a>
+                    <a href="#screenshots">Interface</a>
+                    <a href="#download">Download</a>
+                </div>
+                <div>
+                    <h4>Community</h4>
+                    <a href="https://github.com/Mamba1230/MusicHub" target="_blank" rel="noopener">GitHub</a>
+                    <a href="https://github.com/Mamba1230/MusicHub/issues" target="_blank" rel="noopener">Report a bug</a>
+                    <a href="#faq">FAQ</a>
+                </div>
+            </div>
+        </div>
+        <div class="container footer-bottom">
+            <span>© <span id="year">2026</span> MusicHub</span>
+            <span>Developed by <a href="https://github.com/Mamba1230" target="_blank" rel="noopener">Mamba1230</a></span>
+        </div>
+    </footer>
+
+    <script>
+    (() => {
+        const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        const nav = document.getElementById('nav');
+        const onScroll = () => nav.classList.toggle('is-scrolled', scrollY > 20);
+        onScroll();
+        addEventListener('scroll', onScroll, { passive: true });
+
+        const burger = document.getElementById('burger');
+        burger.addEventListener('click', () => {
+            const open = nav.classList.toggle('is-open');
+            burger.setAttribute('aria-expanded', open);
+            document.body.style.overflow = open ? 'hidden' : '';
+        });
+
+        document.querySelectorAll('a[href^="#"]').forEach(a => {
+            a.addEventListener('click', e => {
+                const id = a.getAttribute('href');
+                const target = id === '#top' ? document.body : document.querySelector(id);
+                if (!target) return;
+                e.preventDefault();
+                nav.classList.remove('is-open');
+                burger.setAttribute('aria-expanded', false);
+                document.body.style.overflow = '';
+                const y = id === '#top' ? 0 : target.getBoundingClientRect().top + scrollY - 80;
+                scrollTo({ top: y, behavior: reduce ? 'auto' : 'smooth' });
+            });
+        });
+
+        const io = new IntersectionObserver(entries => {
+            entries.forEach(en => {
+                if (en.isIntersecting) { en.target.classList.add('is-visible'); io.unobserve(en.target); }
+            });
+        }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+        document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+        document.querySelectorAll('.card').forEach(card => {
+            card.addEventListener('pointermove', e => {
+                const r = card.getBoundingClientRect();
+                card.style.setProperty('--mx', `${e.clientX - r.left}px`);
+                card.style.setProperty('--my', `${e.clientY - r.top}px`);
+            });
+        });
+
+        const tabs = [...document.querySelectorAll('.tab')];
+        const shots = [...document.querySelectorAll('.shot')];
+        const urls = ["music.yandex.ru", "Visualizer", "Home", "music.youtube.com/explore"];
+        const urlEl = document.getElementById('windowUrl');
+        const gallery = document.querySelector('.gallery');
+        const DURATION = 6000;
+        let current = 0, timer;
+
+        const show = i => {
+            current = i;
+            tabs.forEach((t, k) => {
+                t.classList.toggle('is-active', k === i);
+                t.setAttribute('aria-selected', k === i);
+            });
+            shots.forEach((s, k) => s.classList.toggle('is-active', k === i));
+            urlEl.textContent = urls[i];
+        };
+        const schedule = () => {
+            clearTimeout(timer);
+            if (reduce) return;
+            gallery.style.setProperty('--dur', DURATION + 'ms');
+            timer = setTimeout(() => { show((current + 1) % tabs.length); schedule(); }, DURATION);
+        };
+        tabs.forEach((t, i) => t.addEventListener('click', () => { show(i); schedule(); }));
+        gallery.addEventListener('mouseenter', () => { clearTimeout(timer); gallery.classList.add('is-paused'); });
+        gallery.addEventListener('mouseleave', () => { gallery.classList.remove('is-paused'); show(current); schedule(); });
+        schedule();
+
+        // language switcher: close on outside click / Esc
+        const lang = document.querySelector('.lang');
+        if (lang) {
+            document.addEventListener('click', e => { if (!lang.contains(e.target)) lang.removeAttribute('open'); });
+            document.addEventListener('keydown', e => { if (e.key === 'Escape') lang.removeAttribute('open'); });
+        }
+    })();
+    </script>
+</body>
+</html>
